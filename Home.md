@@ -26,5 +26,3 @@
 - There is an example write-up in the Crypto folder, it will give you some general guidance. 
 
 ### 6. Include your incomplete research and write-ups too! 
-
-### 7. When you are ready, delete this "How-To-Use."
